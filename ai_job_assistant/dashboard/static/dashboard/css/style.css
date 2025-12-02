@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f4f6;
+  color: #333;
+  margin: 0;
+}
+header, footer {
+  background-color: #1f2937;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+.dashboard {
+  display: flex;
+  height: 80vh;
+}
+.left-panel, .right-panel {
+  padding: 20px;
+}
+.left-panel {
+  width: 35%;
+  border-right: 1px solid #ccc;
+  background-color: #fff;
+}
+.right-panel {
+  width: 65%;
+  background-color: #fafafa;
+}
+button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.chat-panel {
+  height: 400px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  padding: 10px;
+  background: white;
+}

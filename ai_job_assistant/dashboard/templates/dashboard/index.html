@@ -1,0 +1,44 @@
+{% extends 'dashboard/base.html' %}
+{% load static %}
+{% block content %}
+<div class="dashboard">
+    <!-- LEFT PANEL -->
+    <div class="left-panel">
+        <h3>🧭 Job Portals</h3>
+        <ul>
+            <li><input type="checkbox" checked> LinkedIn</li>
+            <li><input type="checkbox" checked> Naukri</li>
+            <li><input type="checkbox" checked> Glassdoor</li>
+            <li><input type="checkbox" checked> Instahyre</li>
+        </ul>
+
+        <hr>
+        <h3>📄 Resume Upload</h3>
+        <form id="resumeForm" enctype="multipart/form-data" method="POST">
+            {% csrf_token %}
+            <input type="file" name="file" accept=".pdf,.docx" required>
+            <button type="submit">Upload & Parse</button>
+        </form>
+
+        <pre id="resumePreview"></pre>
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="right-panel">
+        <h3>🤖 AI Chat Assistant</h3>
+        <div id="chatMessages" class="chat-panel"></div>
+
+        <div class="chat-controls">
+            <button id="startRun">Start 1-hour Run</button>
+            <button id="pauseRun">Pause Application</button>
+            <button id="showApplied">Show Applied Jobs</button>
+        </div>
+
+        <div id="timerDisplay" style="margin-top:10px; font-weight:bold;"></div>
+    </div>
+</div>
+
+<script src="{% static 'dashboard/js/upload.js' %}"></script>
+<script src="{% static 'dashboard/js/chat.js' %}"></script>
+<script src="{% static 'dashboard/js/timer.js' %}"></script>
+{% endblock %}

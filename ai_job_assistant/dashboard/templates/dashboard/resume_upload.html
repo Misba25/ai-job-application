@@ -1,0 +1,12 @@
+{% extends 'dashboard/base.html' %}
+{% block content %}
+<div class="upload-container">
+    <h2>📄 Upload Resume</h2>
+    <form id="resumeForm" method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Upload</button>
+    </form>
+    <div id="resumePreview"></div>
+</div>
+{% endblock %}

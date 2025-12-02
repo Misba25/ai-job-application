@@ -1,0 +1,14 @@
+{% extends 'dashboard/base.html' %}
+{% block content %}
+<div class="chat-container">
+    <h2>🤖 AI Chat Updates</h2>
+    <div id="chatMessages" class="chat-panel"></div>
+    <div class="chat-controls">
+        <button id="startRun">Start</button>
+        <button id="pauseRun">Pause</button>
+        <button id="showApplied">Show Applied Jobs</button>
+    </div>
+</div>
+<script src="{% static 'dashboard/js/chat.js' %}"></script>
+<script src="{% static 'dashboard/js/timer.js' %}"></script>
+{% endblock %}
